@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kevin Rangpadiya | Electronics & Embedded Systems Engineer</title>
+  <meta name="description" content="Portfolio of Kevin Rangpadiya - Electronics & Embedded Systems Engineer building intelligent hardware, microcontrollers, and power electronics.">
+  <!-- Fonts: Inter (Sans) and JetBrains Mono (Monospace) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-cyan">
+
+  <!-- Blueprint Grid Overlay & Laser Line -->
+  <div class="blueprint-grid">
+    <div class="laser-scanner"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#" class="logo" id="logo">&lt;kevin.r/&gt;</a>
+      
+      <!-- Theme Switch Panel -->
+      <div class="theme-selector">
+        <button class="theme-btn btn-cyan active" data-theme="cyan" title="Cyberpunk Cyan"></button>
+        <button class="theme-btn btn-green" data-theme="green" title="Matrix Green"></button>
+        <button class="theme-btn btn-amber" data-theme="amber" title="CRT Amber"></button>
+        <button class="theme-btn btn-purple" data-theme="purple" title="Slate Purple"></button>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#about" class="nav-link">ABOUT</a>
+        <a href="#skills" class="nav-link">SKILLS</a>
+        <a href="#projects" class="nav-link">PROJECTS</a>
+        <a href="#experience" class="nav-link">EXPERIENCE</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#contact" class="cta-link">Get in touch <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section animate-reveal" id="hero">
+    <div class="hero-content">
+      <div class="hero-tag">// PORTFOLIO · 2026</div>
+      <h1 class="hero-title">Kevin Rangpadiya</h1>
+      <h2 class="hero-subtitle">Electronics & Embedded Systems Engineer</h2>
+      <p class="hero-description">
+        Building intelligent hardware — from microcontrollers to power electronics. Specializing in embedded systems design, hardware-software co-design, and high-performance signal integrity.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          View Projects <span class="btn-arrow">→</span>
+        </a>
+        <a href="https://drive.google.com/file/d/1ctEDESjElq7R2BUD3H9Bvu8AzSpLBEz8/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="download-resume">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download Resume
+        </a>
+      </div>
+
+      <!-- Interactive Shell Terminal Console -->
+      <div class="terminal-container">
+        <div class="terminal-header">
+          <div class="terminal-buttons">
+            <span class="term-dot dot-red"></span>
+            <span class="term-dot dot-yellow"></span>
+            <span class="term-dot dot-green"></span>
+          </div>
+          <div class="terminal-title">kevin@embedded-shell: ~</div>
+          <div class="terminal-status">SYS_OK</div>
+        </div>
+        <div class="terminal-body" id="terminal-body">
+          <div class="terminal-line"><span class="prompt">guest@kevin.r:~$</span> <span class="typed-command">initialize --mcu</span></div>
+          <div class="terminal-line output">Firmware console initialized. System clock 168MHz... OK.</div>
+          <div class="terminal-line output">Type <span class="term-highlight">help</span> or click command shortcuts below:</div>
+        </div>
+        <div class="terminal-shortcuts">
+          <button class="shortcut-btn" data-cmd="about">about</button>
+          <button class="shortcut-btn" data-cmd="skills">skills</button>
+          <button class="shortcut-btn" data-cmd="projects">projects</button>
+          <button class="shortcut-btn" data-cmd="clear">clear</button>
+        </div>
+        <div class="terminal-input-row">
+          <span class="prompt">guest@kevin.r:~$</span>
+          <input type="text" id="terminal-input" placeholder="Type command here..." autocomplete="off">
+        </div>
+      </div>
+
+    </div>
+    <div class="hero-footer">
+      <div class="meta-item">
+        <span class="meta-label">PHONE:</span>
+        <a href="tel:+919876543210" class="meta-value">+91 98765 43210</a>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">EMAIL:</span>
+        <a href="mailto:kevinrangpadiya805@gmail.com" class="meta-value">kevinrangpadiya805@gmail.com</a>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">LOC:</span>
+        <span class="meta-value">Gujarat, India</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section about-section animate-reveal">
+    <div class="section-header">
+      <h3 class="section-title"><span class="section-number">01 /</span> ABOUT</h3>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="paragraph">
+          I am a passionate Electronics & Embedded Systems Engineer dedicated to bridging the gap between physical hardware and intelligent code. My core expertise lies in designing robust embedded firmware, designing complex multilayer PCBs, and conducting failure analysis of power semiconductor modules.
+        </p>
+        <p class="paragraph">
+          With extensive hands-on experience using microcontrollers like the <span class="highlight">STM32</span>, development environments like <span class="highlight">ESP32</span>, and hardware description languages such as <span class="highlight">Verilog</span>, I design systems that optimize performance, efficiency, and size. My work spans everything from high-speed digital designs to power regulation and semiconductor package failure inspection.
+        </p>
+        <p class="paragraph">
+          Whether optimizing gate-driver timing in power systems or validating signal integrity on a logic analyzer, I approach engineering with meticulous detail, technical rigor, and a commitment to clean design.
+        </p>
+      </div>
+      <div class="about-cards">
+
+        <div class="education-card">
+          <div class="card-header-icon">
+            <svg class="tech-icon accent-glow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+            </svg>
+            <span class="card-category">// ACADEMICS</span>
+          </div>
+          <div class="education-details">
+            <h4 class="edu-degree">B.E. Electronics & Communication</h4>
+            <p class="edu-school">L.J. University</p>
+            <div class="edu-divider"></div>
+            <div class="edu-callout">
+              <div class="callout-value">9.00 CGP</div>
+              <div class="callout-label">Semester 7 Current</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toolbox / Skills Section -->
+  <section id="skills" class="section skills-section animate-reveal">
+    <div class="section-header">
+      <h3 class="section-title"><span class="section-number">02 /</span> SKILLS</h3>
+      <div class="section-line"></div>
+    </div>
+    <h2 class="sub-section-title">Toolbox</h2>
+    <div class="skills-grid">
+      <!-- 1. Microcontrollers -->
+      <div class="skill-card">
+        <div class="card-icon-title">
+          <svg class="card-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+            <rect x="9" y="9" width="6" height="6"></rect>
+            <line x1="9" y1="1" x2="9" y2="4"></line>
+            <line x1="15" y1="1" x2="15" y2="4"></line>
+            <line x1="9" y1="20" x2="9" y2="23"></line>
+            <line x1="15" y1="20" x2="15" y2="23"></line>
+            <line x1="20" y1="9" x2="23" y2="9"></line>
+            <line x1="20" y1="15" x2="23" y2="15"></line>
+            <line x1="1" y1="9" x2="4" y2="9"></line>
+            <line x1="1" y1="15" x2="4" y2="15"></line>
+          </svg>
+          <h4 class="skill-card-title">Microcontrollers</h4>
+        </div>
+        <div class="tags-container">
+          <span class="tag">STM32</span>
+          <span class="tag">ESP32</span>
+          <span class="tag">Arduino</span>
+          <span class="tag">MSP430</span>
+          <span class="tag">AVR</span>
+          <span class="tag">ARM Cortex-M</span>
+        </div>
+      </div>
+
+      <!-- 2. Programming -->
+      <div class="skill-card">
+        <div class="card-icon-title">
+          <svg class="card-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+            <line x1="14" y1="4" x2="10" y2="20"></line>
+          </svg>
+          <h4 class="skill-card-title">Programming</h4>
+        </div>
+        <div class="tags-container">
+          <span class="tag">Embedded C</span>
+          <span class="tag">C++</span>
+          <span class="tag">Python</span>
+          <span class="tag">Verilog</span>
+          <span class="tag">Assembly</span>
+          <span class="tag">VHDL</span>
+        </div>
+      </div>
+
+      <!-- 3. Tools -->
+      <div class="skill-card">
+        <div class="card-icon-title">
+          <svg class="card-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+          </svg>
+          <h4 class="skill-card-title">Tools</h4>
+        </div>
+        <div class="tags-container">
+          <span class="tag">Altium Designer</span>
+          <span class="tag">KiCad</span>
+          <span class="tag">STM32CubeIDE</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Git & GitHub</span>
+          <span class="tag">ModelSim</span>
+        </div>
+      </div>
+
+      <!-- 4. Hardware -->
+      <div class="skill-card">
+        <div class="card-icon-title">
+          <svg class="card-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="20" height="20" rx="2" ry="2"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="6" y1="6" x2="6" y2="6.01"></line>
+            <line x1="18" y1="6" x2="18" y2="6.01"></line>
+            <line x1="6" y1="18" x2="6" y2="18.01"></line>
+            <line x1="18" y1="18" x2="18" y2="18.01"></line>
+          </svg>
+          <h4 class="skill-card-title">Hardware</h4>
+        </div>
+        <div class="tags-container">
+          <span class="tag">PCB Design</span>
+          <span class="tag">Multilayer Routing</span>
+          <span class="tag">Signal Integrity</span>
+          <span class="tag">RF Layout</span>
+          <span class="tag">Impedance Matching</span>
+        </div>
+      </div>
+
+      <!-- 5. Test Equipment -->
+      <div class="skill-card">
+        <div class="card-icon-title">
+          <svg class="card-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+            <path d="M6 10c1.5-2 4.5-2 6 0s4.5 2 6 0"></path>
+          </svg>
+          <h4 class="skill-card-title">Test Equipment</h4>
+        </div>
+        <div class="tags-container">
+          <span class="tag">Oscilloscope</span>
+          <span class="tag">Logic Analyzer</span>
+          <span class="tag">Multimeter</span>
+          <span class="tag">Signal Generator</span>
+          <span class="tag">Spectrum Analyzer</span>
+        </div>
+      </div>
+
+      <!-- 6. Power Electronics -->
+      <div class="skill-card">
+        <div class="card-icon-title">
+          <svg class="card-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+          <h4 class="skill-card-title">Power Electronics</h4>
+        </div>
+        <div class="tags-container">
+          <span class="tag">SMPS Design</span>
+          <span class="tag">Buck-Boost Converter</span>
+          <span class="tag">LDO Regulator</span>
+          <span class="tag">Gate Drivers</span>
+          <span class="tag">IGBT Power Modules</span>
+        </div>
+      </div>
+
+      <!-- 7. Semiconductor -->
+      <div class="skill-card">
+        <div class="card-icon-title">
+          <svg class="card-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <h4 class="skill-card-title">Semiconductor</h4>
+        </div>
+        <div class="tags-container">
+          <span class="tag">OSAT Packaging</span>
+          <span class="tag">IC Verification</span>
+          <span class="tag">FPGA Synthesis</span>
+          <span class="tag">CMOS Layout</span>
+          <span class="tag">Thermal Simulation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Work / Projects Section -->
+  <section id="projects" class="section projects-section animate-reveal">
+    <div class="section-header">
+      <h3 class="section-title"><span class="section-number">03 /</span> PROJECTS</h3>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-subheader">
+      <h2 class="sub-section-title">Selected work</h2>
+      
+      <!-- Interactive Project Categories Filter -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="firmware">FIRMWARE</button>
+        <button class="filter-btn" data-filter="hardware">HARDWARE</button>
+        <button class="filter-btn" data-filter="analog">ANALOG/IC</button>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+      <!-- 1. Verilog 8-Bit Computer -->
+      <div class="project-card" data-category="hardware">
+        <div class="project-card-header">
+          <span class="project-index">01</span>
+          <svg class="project-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="20" height="20" rx="2" ry="2"></rect>
+            <path d="M6 6h12v12H6z"></path>
+            <line x1="6" y1="12" x2="18" y2="12"></line>
+            <line x1="12" y1="6" x2="12" y2="18"></line>
+          </svg>
+        </div>
+        <div class="project-card-body">
+          <h4 class="project-title">Verilog 8-Bit Computer</h4>
+          <p class="project-desc">
+            Designed a custom Von Neumann architecture computer in Verilog. Simulated execution routines on ModelSim and mapped to a Cyclone IV FPGA.
+          </p>
+        </div>
+        <div class="project-card-footer">
+          <span class="proj-tag">Verilog</span>
+          <span class="proj-tag">FPGA</span>
+          <span class="proj-tag">ModelSim</span>
+          <span class="proj-tag">ISA</span>
+        </div>
+      </div>
+
+      <!-- 2. Digital Inductance Meter -->
+      <div class="project-card" data-category="analog">
+        <div class="project-card-header">
+          <span class="project-index">02</span>
+          <svg class="project-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 12h3l3-9 4 18 3-10 3 1h3"></path>
+          </svg>
+        </div>
+        <div class="project-card-body">
+          <h4 class="project-title">Digital Inductance Meter</h4>
+          <p class="project-desc">
+            Built an LC tank resonant circuit frequency-tracking meter. Controlled by an ATmega328P with auto-calibration routines for high resolution.
+          </p>
+        </div>
+        <div class="project-card-footer">
+          <span class="proj-tag">ATmega328P</span>
+          <span class="proj-tag">Analog Front-End</span>
+          <span class="proj-tag">Altium</span>
+        </div>
+      </div>
+
+      <!-- 3. STM32 Quadcopter Flight Controller -->
+      <div class="project-card" data-category="firmware">
+        <div class="project-card-header">
+          <span class="project-index">03</span>
+          <svg class="project-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+          </svg>
+        </div>
+        <div class="project-card-body">
+          <h4 class="project-title">STM32 Flight Controller</h4>
+          <p class="project-desc">
+            FreeRTOS-based quadcopter firmware on STM32F4. Integrates MPU6050 sensor fusion via I2C, custom PID loops, and high-frequency PWM motor control.
+          </p>
+        </div>
+        <div class="project-card-footer">
+          <span class="proj-tag">STM32F4</span>
+          <span class="proj-tag">FreeRTOS</span>
+          <span class="proj-tag">I2C</span>
+          <span class="proj-tag">PID Control</span>
+        </div>
+      </div>
+
+      <!-- 4. IoT Smart Power Meter -->
+      <div class="project-card" data-category="firmware">
+        <div class="project-card-header">
+          <span class="project-index">04</span>
+          <svg class="project-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M18 10h-1.25M6 10H7.25M12 2v2M12 20v2M20 12h2M2 12h2M12 6a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"></path>
+          </svg>
+        </div>
+        <div class="project-card-body">
+          <h4 class="project-title">IoT Smart Power Meter</h4>
+          <p class="project-desc">
+            Acquired real-time voltage/current readings using ACS712 sensors. Data is processed locally by an ESP32 and transmitted via MQTT to cloud dashboard.
+          </p>
+        </div>
+        <div class="project-card-footer">
+          <span class="proj-tag">ESP32</span>
+          <span class="proj-tag">ACS712</span>
+          <span class="proj-tag">MQTT</span>
+          <span class="proj-tag">Node-RED</span>
+        </div>
+      </div>
+
+      <!-- 5. High-Efficiency Buck Converter -->
+      <div class="project-card" data-category="hardware">
+        <div class="project-card-header">
+          <span class="project-index">05</span>
+          <svg class="project-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="6" y1="19" x2="6" y2="5"></line>
+            <line x1="18" y1="19" x2="18" y2="5"></line>
+            <path d="M6 12h12"></path>
+          </svg>
+        </div>
+        <div class="project-card-body">
+          <h4 class="project-title">Synchronous Buck Converter</h4>
+          <p class="project-desc">
+            Designed a 24V-to-5V synchronous step-down converter yielding 94% efficiency. Modeled power stage loop, switching loss, and transient loads in Altium.
+          </p>
+        </div>
+        <div class="project-card-footer">
+          <span class="proj-tag">SMPS</span>
+          <span class="proj-tag">PCB Layout</span>
+          <span class="proj-tag">Thermal Analysis</span>
+        </div>
+      </div>
+
+      <!-- 6. CAN Bus Diagnostic Tool -->
+      <div class="project-card" data-category="firmware">
+        <div class="project-card-header">
+          <span class="project-index">06</span>
+          <svg class="project-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+        </div>
+        <div class="project-card-body">
+          <h4 class="project-title">CAN Bus Diagnostic Tool</h4>
+          <p class="project-desc">
+            Sniffed automotive CAN messages using MCP2515 hardware layer with STM32. Created a cross-platform Python dashboard displaying vehicle statistics.
+          </p>
+        </div>
+        <div class="project-card-footer">
+          <span class="proj-tag">CAN Bus</span>
+          <span class="proj-tag">MCP2515</span>
+          <span class="proj-tag">STM32</span>
+          <span class="proj-tag">Python</span>
+        </div>
+      </div>
+
+      <!-- 7. CMOS Operational Amplifier -->
+      <div class="project-card" data-category="analog">
+        <div class="project-card-header">
+          <span class="project-index">07</span>
+          <svg class="project-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"></circle>
+            <circle cx="12" cy="12" r="6"></circle>
+            <circle cx="12" cy="12" r="2"></circle>
+          </svg>
+        </div>
+        <div class="project-card-body">
+          <h4 class="project-title">CMOS Operational Amplifier</h4>
+          <p class="project-desc">
+            Designed a 2-stage CMOS op-amp on 180nm technology node. Simulated AC performance, gain, phase margin, and CMRR inside Cadence Virtuoso tools.
+          </p>
+        </div>
+        <div class="project-card-footer">
+          <span class="proj-tag">Cadence Virtuoso</span>
+          <span class="proj-tag">CMOS 180nm</span>
+          <span class="proj-tag">Analog IC</span>
+        </div>
+      </div>
+
+      <!-- 8. FPGA Logic Analyzer -->
+      <div class="project-card" data-category="hardware">
+        <div class="project-card-header">
+          <span class="project-index">08</span>
+          <svg class="project-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="3" y1="9" x2="21" y2="9"></line>
+            <line x1="3" y1="15" x2="21" y2="15"></line>
+            <line x1="9" y1="9" x2="9" y2="21"></line>
+            <line x1="15" y1="9" x2="15" y2="21"></line>
+          </svg>
+        </div>
+        <div class="project-card-body">
+          <h4 class="project-title">FPGA Logic Analyzer</h4>
+          <p class="project-desc">
+            Designed an 8-channel logic probe capturing signals up to 50MHz. Synthesized block RAM buffering architecture in Spartan-6 FPGA using Verilog RTL.
+          </p>
+        </div>
+        <div class="project-card-footer">
+          <span class="proj-tag">Verilog</span>
+          <span class="proj-tag">Spartan-6</span>
+          <span class="proj-tag">SPI Protocol</span>
+          <span class="proj-tag">RTL Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience-section animate-reveal">
+    <div class="section-header">
+      <h3 class="section-title"><span class="section-number">04 /</span> EXPERIENCE</h3>
+      <div class="section-line"></div>
+    </div>
+    <h2 class="sub-section-title">Hands-on highlight</h2>
+    
+    <div class="experience-card-large">
+      <div class="exp-icon-title">
+        <div class="exp-icon-container accent-glow">
+          <svg class="microscope-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 21h12M8 21v-4a4 4 0 0 1 4-4h0a4 4 0 0 1 4 4v4"></path>
+            <line x1="9" y1="13" x2="15" y2="13"></line>
+            <path d="M12 9a3 3 0 0 0-3-3v0"></path>
+            <line x1="9" y1="3" x2="15" y2="3"></line>
+            <line x1="12" y1="3" x2="12" y2="11"></line>
+            <circle cx="12" cy="11" r="1.5"></circle>
+          </svg>
+        </div>
+        <div class="exp-title-meta">
+          <h4 class="exp-job-title">OSAT Semiconductor Packaging & IGBT Module Analysis</h4>
+          <p class="exp-subtitle">Research Internship & Lab Assistant</p>
+        </div>
+      </div>
+      <div class="exp-body">
+        <p class="paragraph">
+          Conducted failure analysis and thermal optimization studies on IGBT power modules for EV traction inverters. Maintained cleanroom-standard testing setups, inspecting wire-bonding failures, voids in die-attach solder layers, and heat dissipation pathways using ultrasonic microscope scanning and electron microscopes.
+        </p>
+        <p class="paragraph">
+          Coordinated package characterization protocols matching global JEDEC standards, optimizing wire-bonding loops to minimize stray inductance, which significantly lowered transient overvoltages during high-frequency switching operations.
+        </p>
+      </div>
+      <div class="experience-footer">
+        <span class="exp-tag">OSAT Packaging</span>
+        <span class="exp-tag">IGBT Module Analysis</span>
+        <span class="exp-tag">Semiconductor Failure Analysis</span>
+        <span class="exp-tag">JEDEC Standards</span>
+        <span class="exp-tag">Thermal Simulation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section certifications-section animate-reveal">
+    <div class="section-header">
+      <h3 class="section-title"><span class="section-number">05 /</span> CERTIFICATIONS</h3>
+      <div class="section-line"></div>
+    </div>
+    <h2 class="sub-section-title">Credentials</h2>
+    
+    <div class="certifications-grid">
+      <!-- Cert 1 -->
+      <div class="cert-card">
+        <div class="cert-icon-container">
+          <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="8" r="7"></circle>
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+          </svg>
+        </div>
+        <h4 class="cert-title">Advanced PCB Design & Signal Integrity (Altium)</h4>
+      </div>
+
+      <!-- Cert 2 -->
+      <div class="cert-card">
+        <div class="cert-icon-container">
+          <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="8" r="7"></circle>
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+          </svg>
+        </div>
+        <h4 class="cert-title">Embedded Linux Systems & Kernel Development</h4>
+      </div>
+
+      <!-- Cert 3 -->
+      <div class="cert-card">
+        <div class="cert-icon-container">
+          <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="8" r="7"></circle>
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+          </svg>
+        </div>
+        <h4 class="cert-title">STM32 Microcontroller Architecture & Firmware</h4>
+      </div>
+
+      <!-- Cert 4 -->
+      <div class="cert-card">
+        <div class="cert-icon-container">
+          <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="8" r="7"></circle>
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+          </svg>
+        </div>
+        <h4 class="cert-title">FPGA Synthesis & ASIC Design Flow</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact Section -->
+  <footer id="contact" class="footer-section animate-reveal">
+    <div class="footer-top">
+      <div class="footer-cta-block">
+        <span class="footer-label">LET'S BUILD SOMETHING</span>
+        <h2 class="footer-heading">Get in touch.</h2>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-email-col">
+          <a href="mailto:kevinrangpadiya805@gmail.com" class="footer-email">kevinrangpadiya805@gmail.com</a>
+        </div>
+        <div class="footer-social-col">
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/kevin-patel-5a011a2a9/" target="_blank" rel="noopener noreferrer" class="social-box" aria-label="LinkedIn">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="https://github.com/KEVINPATEL006" target="_blank" rel="noopener noreferrer" class="social-box" aria-label="GitHub">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </a>
+            <a href="mailto:kevinrangpadiya805@gmail.com" class="social-box" aria-label="Email">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-bottom">
+      <div class="copyright">
+        © 2026 Kevin Rangpadiya. All rights reserved.
+      </div>
+      <div class="footprint">
+        Designed & built with care · v1.0
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
